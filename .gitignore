@@ -25,3 +25,6 @@ Desktop.ini
 
 # Logs
 *.log
+# File Organizer local test files and generated output
+/File_Organizer/sample_files/
+/File_Organizer/Organized_Files/
