@@ -1,0 +1,8 @@
+{
+    "greeting": "Hello! It's nice to meet you. How can I help?",
+    "identity": "I'm your Rule-Based Terminal Assistant. I'm designed to respond to predefined commands.",
+    "help": "I can greet you, introduce myself, respond to thanks, and end our conversation.",
+    "thanks": "You're welcome! I'm happy to help.",
+    "goodbye": "Goodbye! Have a productive day.",
+    "unknown": "I'm sorry, I don't understand that. Try asking for help to see what I can do."
+}
